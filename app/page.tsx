@@ -1,6 +1,6 @@
 import Navbar from "@/pages/navbar";
 import MainContent from "@/pages/main-layout";
-import { Footer } from "@/pages/footer";
+import Footer from "@/pages/footer";
 
 export default function Home() {
 	return (

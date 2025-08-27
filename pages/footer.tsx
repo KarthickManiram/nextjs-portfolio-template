@@ -1,6 +1,6 @@
 import { footerText } from "@/constants/sections";
 
-export function Footer() {
+export default function Footer() {
 	const { copyright, credits } = footerText;
 
 	return (

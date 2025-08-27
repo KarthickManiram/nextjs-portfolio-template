@@ -7,7 +7,7 @@ import Experience from "@/pages/experience";
 import Contact from "@/pages/contact";
 import Projects from "@/pages/projects";
 import ScrollIndicator from "@/pages/scrollIndicator";
-import { SocialLinks } from "@/pages/social-link";
+import SocialLinks from "@/pages/social-link";
 
 export default function MainLayout() {
 	return (

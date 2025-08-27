@@ -7,7 +7,7 @@ interface SocialLinksProps {
 	iconSize?: number;
 }
 
-export function SocialLinks({ className, iconSize = 20 }: SocialLinksProps) {
+export default function SocialLinks({ className, iconSize = 20 }: SocialLinksProps) {
 	const { socialLinks } = socialItems;
 
 	return (

@@ -2,7 +2,7 @@ import type React from "react";
 import type { Metadata, Viewport } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
-import { ThemeProvider } from "@/pages/theme-provider";
+import ThemeProvider from "@/pages/theme-provider";
 
 // Initialize font
 const inter = Inter({ subsets: ["latin"], display: "swap" });
