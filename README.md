@@ -8,7 +8,7 @@ A fully responsive and customizable **Next.js portfolio template** with demo con
 
 ## Demo
 
-Check out the live demo here: [Live Demo Link](https://your-demo-link.vercel.app)  
+Check out the live demo here: [Live Demo Link](https://nextjs-portfolio-template-woad.vercel.app/)  
 
 > The demo content is placeholder content. Replace it with your own projects, experience, and personal details.
 
@@ -33,7 +33,7 @@ Check out the live demo here: [Live Demo Link](https://your-demo-link.vercel.app
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/nextjs-portfolio-template.git
+git clone https://github.com/KarthickManiram/nextjs-portfolio-template.git
 cd nextjs-portfolio-template
 ```
 ### 2. Install dependencies
@@ -45,6 +45,8 @@ npm install
 ```bash
 npm run dev
 ```
+Open http://localhost:3000 to view it in the browser.
+
 
 ## Deployment
 
