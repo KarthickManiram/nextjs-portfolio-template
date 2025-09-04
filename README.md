@@ -8,7 +8,7 @@ A fully responsive and customizable **Next.js portfolio template** with demo con
 
 ## Demo
 
-Check out the live demo here: [Live Demo Link](https://nextjs-portfolio-template-woad.vercel.app/)  
+Check out the live demo here: [Live Demo Link](https://nextjs-portfolio-template-karthick.vercel.app/)  
 
 > The demo content is placeholder content. Replace it with your own projects, experience, and personal details.
 
